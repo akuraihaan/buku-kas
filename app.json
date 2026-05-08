@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "frontend-buku-kas",
-    "slug": "frontend-buku-kas",
+    "slug": "catat-keuangan",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "17731be3-41af-455a-9227-38a6043b7ced"
+      }
+    },
+    "owner": "akuraihaan"
   }
 }
